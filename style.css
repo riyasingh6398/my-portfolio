@@ -1,0 +1,363 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1120;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    width: 100%;
+    background: #111a2e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a855f7;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        radial-gradient(circle at 85% 20%, #30205b 0%, transparent 35%),
+        #0b1120;
+}
+
+.home-content {
+    max-width: 750px;
+}
+
+.intro {
+    color: #a855f7;
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.home h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.home h1 span {
+    color: #a855f7;
+}
+
+.home h2 {
+    font-size: 25px;
+    color: #c4b5fd;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #b8c0d0;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #9333ea, #6366f1);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-right: 12px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #9333ea55;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 1px solid #a855f7;
+}
+
+/* =========================
+   COMMON SECTION
+========================= */
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #a855f7;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background: #111a2e;
+    border-radius: 15px;
+    border: 1px solid #26324a;
+}
+
+.about-content p {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 25px 15px;
+    background: #111a2e;
+    border: 1px solid #303c58;
+    border-radius: 12px;
+    color: #c4b5fd;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    background: #9333ea;
+    color: white;
+    transform: translateY(-7px);
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #111a2e;
+    padding: 30px 22px;
+    border-radius: 15px;
+    border: 1px solid #303c58;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #a855f7;
+    box-shadow: 0 10px 25px #00000044;
+}
+
+.project-card h3 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.project-card p {
+    color: #b8c0d0;
+    font-size: 14px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-content {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #111a2e;
+    border-radius: 15px;
+    border: 1px solid #303c58;
+}
+
+.contact-content p {
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #111a2e;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        min-height: 75vh;
+        padding: 60px 7%;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+
+    .home h2 {
+        font-size: 20px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        margin-bottom: 12px;
+    }
+}
+  
+
+/* Active Navigation */
+
+.nav-links a.active {
+    color: #a855f7;
+}
+
+/* Scroll Reveal Animation */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
